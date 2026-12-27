@@ -1,0 +1,19 @@
+body{
+    background-color: lavenderblush;
+}
+
+h1
+{
+    color: pink;
+}
+
+#main-title {
+  color: teal;
+}
+.highlight {
+  color: darkcyan;
+  font-weight: bold;
+}
+h2, p {
+  font-family: Arial, sans-serif;
+}
