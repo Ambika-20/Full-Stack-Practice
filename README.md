@@ -13,4 +13,5 @@ This space is dedicated purely to **hands-on coding tasks and mini-projects** bu
 Full-Stack-Practice/
 ├── 01-html-profile/
 │   └── index.html
+|   └── style.css
 └── README.md
